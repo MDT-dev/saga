@@ -1,0 +1,110 @@
+@media screen and (max-width: 48.125rem) {
+
+    /*hero*/
+    #title-hero {
+        font-size: 2.875rem !important;
+    }
+
+    nav {
+        position: relative !important;
+    }
+
+    #mouse {
+        position: absolute !important;
+        bottom: 0.625rem !important;
+        left: 36% !important;
+    }
+
+
+
+    .about-saga h2 {
+        font-size: 20pt !important;
+        margin-left: 1.25rem;
+    }
+
+    .about-saga p {
+        font-size: 13pt !important;
+
+    }
+
+    .reset-about {
+        margin-left: 1.25rem;
+        margin-right: 1.25rem;
+    }
+
+    .reset-about{
+        padding: 0 !important;
+    }
+    
+
+    .row h2 {
+        font-size: 20pt !important;
+    }
+
+    .title {
+        font-size: 1.0625rem !important;
+    }
+
+
+    .text-info1 {
+        font-size: 0.875rem !important;
+    }
+
+    .text-info2 {
+        font-size: 0.875rem !important;
+        overflow-x: auto;
+    }
+
+
+
+
+
+    .scroll-container::-webkit-scrollbar,
+    .scroll-container2::-webkit-scrollbar {
+        width: 0;
+    }
+
+    .project-text{
+        display: block;
+        font-family: Montserrat;
+        font-size: 1.0625rem;
+        color: rgba(57, 58, 58, 1);
+    }
+   
+      
+
+ 
+.card-title1 {
+    font-size: 18pt;
+
+}
+
+.card-text{
+   margin-bottom: 1.25rem !important;
+}
+
+.col-sm-4 img {
+    display: none;
+}
+
+.copy {
+    font-size: 0.875rem !important;
+}
+
+.button {
+    width: 100%;
+}
+
+
+
+}
+
+@media screen and (max-width:26.9375rem) {
+    .scroll-container2{
+        display:flex;
+        flex-direction:row;
+        align-items: center;
+        justify-content: center;
+       } 
+    
+}
